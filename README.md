@@ -85,7 +85,7 @@ LQR-Space-Robot/
 4. Run the main MATLAB script.
 
 ```matlab
-main
+free_flying_robot_simulation
 ```
 
 Note: Update the script names and execution instructions according to the actual implementation.
